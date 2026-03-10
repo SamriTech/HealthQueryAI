@@ -16,6 +16,12 @@ dotenv.load_dotenv()
 
 app = FastAPI()
 
+# Add your Vercel URL here
+origins = [
+    "https://health-query-ai-zdgb.vercel.app/",
+    "http://localhost:3000", # for local testing
+]
+
 
 app.add_middleware(
     CORSMiddleware,
