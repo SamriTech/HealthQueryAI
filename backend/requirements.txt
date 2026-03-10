@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+python-dotenv
+groq
+google-generativeai
+openai-whisper
+python-multipart
